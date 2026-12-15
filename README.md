@@ -92,3 +92,27 @@ print(h["jumlah_bercak"], h["persen_bercak"], h["kelas"])
 - F1 tepi tertinggi: Canny kanal R sesudah praproses (0,980).
 - Parameter final bercak.py: k = 4,0; SE elips; opening 3; closing 3; luas_min 20.
 - Galat absolut rerata persen bercak 0,354; korelasi 0,976; akurasi kelas 0,950 (57 dari 60).
+
+## Praktikum P7–P12
+
+Notebook praktikum Computer Vision studi kasus SIMUTEH:
+
+| Pertemuan | Materi | File Notebook |
+|---|---|---|
+| P7 | Segmentasi | P7_Segmentasi_2230511115.ipynb |
+| P9 | Ekstraksi Fitur | P9_Fitur_2230511115.ipynb |
+| P10 | Transformasi Geometri dan Pencocokan | P10_Geometri_2230511115.ipynb |
+| P11 | Klasifikasi KNN dan SVM | P11_Klasifikasi_2230511115.ipynb |
+| P12 | CNN dan Transfer Learning | P12_CNN_2230511115.ipynb |
+
+## Identitas
+
+Nama: Ramadi Hayqal Dwinugraha
+
+NIM: 2230511115
+
+SEED: 1115
+
+## Repository Version
+
+Latest Tag: v0.8-cnn
